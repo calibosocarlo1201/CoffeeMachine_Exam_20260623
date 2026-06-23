@@ -1,0 +1,68 @@
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\appsettings.Development.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\appsettings.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.exe
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.deps.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.runtimeconfig.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.pdb
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.Core.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.Core.pdb
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.csproj.AssemblyReference.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.AssemblyInfoInputs.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.AssemblyInfo.cs
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.csproj.CoreCompileInputs.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.CoffeeMachine.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.build.CoffeeMachine.API.props
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.CoffeeMachine.API.props
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.CoffeeMachine.API.props
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\scopedcss\bundle\CoffeeMachine.API.styles.css
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMa.86395C10.Up2Date
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\refint\CoffeeMachine.API.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.pdb
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.genruntimeconfig.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\ref\CoffeeMachine.API.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\appsettings.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.exe
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.deps.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.runtimeconfig.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.API.pdb
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.Core.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\bin\Debug\net8.0\CoffeeMachine.Core.pdb
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.csproj.AssemblyReference.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.AssemblyInfoInputs.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.AssemblyInfo.cs
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.csproj.CoreCompileInputs.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.CoffeeMachine.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.build.CoffeeMachine.API.props
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.CoffeeMachine.API.props
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.CoffeeMachine.API.props
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\scopedcss\bundle\CoffeeMachine.API.styles.css
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMa.86395C10.Up2Date
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\refint\CoffeeMachine.API.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.pdb
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\CoffeeMachine.API.genruntimeconfig.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.API\obj\Debug\net8.0\ref\CoffeeMachine.API.dll

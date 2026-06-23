@@ -1,0 +1,22 @@
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.deps.json
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.pdb
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.AssemblyInfoInputs.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.AssemblyInfo.cs
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.csproj.CoreCompileInputs.cache
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\refint\CoffeeMachine.Core.dll
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.pdb
+D:\Carlo\Projects\ASP NET Core\CoffeeShopAPIExam_Accenture\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\ref\CoffeeMachine.Core.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.deps.json
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\bin\Debug\net8.0\CoffeeMachine.Core.pdb
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.AssemblyInfoInputs.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.AssemblyInfo.cs
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.csproj.CoreCompileInputs.cache
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\refint\CoffeeMachine.Core.dll
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\CoffeeMachine.Core.pdb
+C:\Users\calib\Downloads\Accenture_Exam_20260623\CoffeeMachine\CoffeeMachine.Core\obj\Debug\net8.0\ref\CoffeeMachine.Core.dll
